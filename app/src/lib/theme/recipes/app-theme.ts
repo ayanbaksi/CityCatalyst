@@ -38,7 +38,7 @@ export const appTheme = createSystem(defaultConfig, {
           // only render map on the client
           alternative: {
             value: {
-              base: "{colors.blue_theme.contentAlternative}",
+              base: "{colors.blue_theme.content.alternative}",
               _blue_theme: "{colors.blue_theme.content.alternative}",
               _light_brown_theme:
                 "{colors.light_brown_theme.content.alternative}",
